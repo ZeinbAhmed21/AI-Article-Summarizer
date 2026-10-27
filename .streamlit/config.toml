@@ -1,0 +1,17 @@
+# Rose & Burgundy — safe default Streamlit theme.
+# Colors match config.COLORS. The app injects additional CSS on top of this.
+
+[theme]
+base = "light"
+primaryColor = "#A63D62"
+backgroundColor = "#FFF7F8"
+secondaryBackgroundColor = "#F3E0E7"
+textColor = "#30212A"
+font = "sans serif"
+
+[server]
+headless = true
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false

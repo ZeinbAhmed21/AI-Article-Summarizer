@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Caches / build
+.pytest_cache/
+.streamlit/secrets.toml
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Exports produced by users
+exports/
+*.docx
+*.txt.zip

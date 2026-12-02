@@ -1,5 +1,10 @@
 # 🌹 AI Article Summarizer
 
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&labelColor=2b2b2b&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&labelColor=2b2b2b&logo=huggingface&logoColor=black" alt="Hugging Face">
+<img src="https://img.shields.io/badge/NLP-6f42c1?style=flat-square&labelColor=2b2b2b" alt="NLP"></p>
+
 **Tagline:** *Read Less. Understand More.*
 
 An interactive **Streamlit** app that fetches TechCrunch articles, extracts and
